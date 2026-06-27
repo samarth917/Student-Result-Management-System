@@ -1,0 +1,12 @@
+================================
+    STUDENT RESULT MANAGEMENT
+================================
+
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Show Topper
+7. Show Class Average
+8. Exit

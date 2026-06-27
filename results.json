@@ -1,0 +1,15 @@
+{
+    "15": {
+        "name": "Samarth ",
+        "marks": {
+            "Maths": 90.0,
+            "Science": 85.0,
+            "English": 88.0,
+            "History": 96.0,
+            "Computer": 92.0
+        },
+        "total": 451.0,
+        "percentage": 90.2,
+        "grade": "A+"
+    }
+}
